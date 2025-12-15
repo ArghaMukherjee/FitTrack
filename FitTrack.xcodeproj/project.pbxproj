@@ -3,66 +3,47 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 77;
+	objectVersion = 56;
 	objects = {
 
-/* Begin PBXContainerItemProxy section */
-		FC304ACB2EF048B300B3AA02 /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = FC304AB52EF048B100B3AA02 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = FC304ABC2EF048B100B3AA02;
-			remoteInfo = FitTrack;
-		};
-		FC304AD52EF048B300B3AA02 /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = FC304AB52EF048B100B3AA02 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = FC304ABC2EF048B100B3AA02;
-			remoteInfo = FitTrack;
-		};
-/* End PBXContainerItemProxy section */
+/* Begin PBXBuildFile section */
+		FC304AE72EF04A9A00B3AA10 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC304AE72EF04A9A00B3AA02; };
+		FC304AE82EF04A9A00B3AA11 /* FitTrackApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC304AE82EF04A9A00B3AA02; };
+		FC304AEB2EF04A9A00B3AA12 /* DietPlan.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC304AEB2EF04A9A00B3AA02; };
+		FC304AEC2EF04A9A00B3AA13 /* UserProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC304AEC2EF04A9A00B3AA02; };
+		FC304AED2EF04A9A00B3AA14 /* Workout.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC304AED2EF04A9A00B3AA02; };
+		FC304AEF2EF04A9A00B3AA15 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = FC304AEF2EF04A9A00B3AA02; };
+		FC304AF12EF04A9A00B3AA16 /* PoseDetectionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC304AF12EF04A9A00B3AA02; };
+		FC304AF42EF04A9A00B3AA17 /* CameraWorkoutView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC304AF42EF04A9A00B3AA02; };
+		FC304AF62EF04A9A00B3AA18 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC304AF62EF04A9A00B3AA02; };
+		FC304AF82EF04A9A00B3AA19 /* DietPlanView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC304AF82EF04A9A00B3AA02; };
+		FC304AFA2EF04A9A00B3AA20 /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC304AFA2EF04A9A00B3AA02; };
+		FC304AFC2EF04A9A00B3AA21 /* ActiveWorkoutView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC304AFC2EF04A9A00B3AA02; };
+		FC304AFD2EF04A9A00B3AA22 /* WorkoutBuilderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC304AFD2EF04A9A00B3AA02; };
+		FC304AFE2EF04A9A00B3AA23 /* WorkoutListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC304AFE2EF04A9A00B3AA02; };
+/* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		FC304ABD2EF048B100B3AA02 /* FitTrack.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FitTrack.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		FC304ACA2EF048B300B3AA02 /* FitTrackTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FitTrackTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		FC304AD42EF048B300B3AA02 /* FitTrackUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FitTrackUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		FC304AE62EF04A9A00B3AA01 /* FitTrack.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FitTrack.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		FC304AE72EF04A9A00B3AA02 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		FC304AE82EF04A9A00B3AA02 /* FitTrackApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitTrackApp.swift; sourceTree = "<group>"; };
+		FC304AEA2EF04A9A00B3AA02 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		FC304AEB2EF04A9A00B3AA02 /* DietPlan.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DietPlan.swift; sourceTree = "<group>"; };
+		FC304AEC2EF04A9A00B3AA02 /* UserProfile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserProfile.swift; sourceTree = "<group>"; };
+		FC304AED2EF04A9A00B3AA02 /* Workout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Workout.swift; sourceTree = "<group>"; };
+		FC304AEF2EF04A9A00B3AA02 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		FC304AF12EF04A9A00B3AA02 /* PoseDetectionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PoseDetectionService.swift; sourceTree = "<group>"; };
+		FC304AF42EF04A9A00B3AA02 /* CameraWorkoutView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraWorkoutView.swift; sourceTree = "<group>"; };
+		FC304AF62EF04A9A00B3AA02 /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		FC304AF82EF04A9A00B3AA02 /* DietPlanView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DietPlanView.swift; sourceTree = "<group>"; };
+		FC304AFA2EF04A9A00B3AA02 /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		FC304AFC2EF04A9A00B3AA02 /* ActiveWorkoutView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActiveWorkoutView.swift; sourceTree = "<group>"; };
+		FC304AFD2EF04A9A00B3AA02 /* WorkoutBuilderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutBuilderView.swift; sourceTree = "<group>"; };
+		FC304AFE2EF04A9A00B3AA02 /* WorkoutListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutListView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		FC304ABF2EF048B100B3AA02 /* FitTrack */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = FitTrack;
-			sourceTree = "<group>";
-		};
-		FC304ACD2EF048B300B3AA02 /* FitTrackTests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = FitTrackTests;
-			sourceTree = "<group>";
-		};
-		FC304AD72EF048B300B3AA02 /* FitTrackUITests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = FitTrackUITests;
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
-
 /* Begin PBXFrameworksBuildPhase section */
-		FC304ABA2EF048B100B3AA02 /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		FC304AC72EF048B300B3AA02 /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		FC304AD12EF048B300B3AA02 /* Frameworks */ = {
+		FC304AE32EF04A9A00B3AA01 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -72,504 +53,342 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		FC304AB42EF048B100B3AA02 = {
+		FC304AE92EF04A9A00B3AA02 /* App */ = {
 			isa = PBXGroup;
 			children = (
-				FC304ABF2EF048B100B3AA02 /* FitTrack */,
-				FC304ACD2EF048B300B3AA02 /* FitTrackTests */,
-				FC304AD72EF048B300B3AA02 /* FitTrackUITests */,
-				FC304ABE2EF048B100B3AA02 /* Products */,
+				FC304AE72EF04A9A00B3AA02 /* ContentView.swift */,
+				FC304AE82EF04A9A00B3AA02 /* FitTrackApp.swift */,
 			);
+			path = App;
 			sourceTree = "<group>";
 		};
-		FC304ABE2EF048B100B3AA02 /* Products */ = {
+		FC304AEE2EF04A9A00B3AA02 /* Models */ = {
 			isa = PBXGroup;
 			children = (
-				FC304ABD2EF048B100B3AA02 /* FitTrack.app */,
-				FC304ACA2EF048B300B3AA02 /* FitTrackTests.xctest */,
-				FC304AD42EF048B300B3AA02 /* FitTrackUITests.xctest */,
+				FC304AEB2EF04A9A00B3AA02 /* DietPlan.swift */,
+				FC304AEC2EF04A9A00B3AA02 /* UserProfile.swift */,
+				FC304AED2EF04A9A00B3AA02 /* Workout.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		FC304AF02EF04A9A00B3AA02 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				FC304AEF2EF04A9A00B3AA02 /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		FC304AF22EF04A9A00B3AA02 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				FC304AF12EF04A9A00B3AA02 /* PoseDetectionService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		FC304AF32EF04A9A00B3AA02 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		FC304AF52EF04A9A00B3AA02 /* Camera */ = {
+			isa = PBXGroup;
+			children = (
+				FC304AF42EF04A9A00B3AA02 /* CameraWorkoutView.swift */,
+			);
+			path = Camera;
+			sourceTree = "<group>";
+		};
+		FC304AF72EF04A9A00B3AA02 /* Dashboard */ = {
+			isa = PBXGroup;
+			children = (
+				FC304AF62EF04A9A00B3AA02 /* DashboardView.swift */,
+			);
+			path = Dashboard;
+			sourceTree = "<group>";
+		};
+		FC304AF92EF04A9A00B3AA02 /* Diet */ = {
+			isa = PBXGroup;
+			children = (
+				FC304AF82EF04A9A00B3AA02 /* DietPlanView.swift */,
+			);
+			path = Diet;
+			sourceTree = "<group>";
+		};
+		FC304AFB2EF04A9A00B3AA02 /* Profile */ = {
+			isa = PBXGroup;
+			children = (
+				FC304AFA2EF04A9A00B3AA02 /* ProfileView.swift */,
+			);
+			path = Profile;
+			sourceTree = "<group>";
+		};
+		FC304AFF2EF04A9A00B3AA02 /* Workout */ = {
+			isa = PBXGroup;
+			children = (
+				FC304AFC2EF04A9A00B3AA02 /* ActiveWorkoutView.swift */,
+				FC304AFD2EF04A9A00B3AA02 /* WorkoutBuilderView.swift */,
+				FC304AFE2EF04A9A00B3AA02 /* WorkoutListView.swift */,
+			);
+			path = Workout;
+			sourceTree = "<group>";
+		};
+		FC304B002EF04A9A00B3AA02 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				FC304AF52EF04A9A00B3AA02 /* Camera */,
+				FC304AF72EF04A9A00B3AA02 /* Dashboard */,
+				FC304AF92EF04A9A00B3AA02 /* Diet */,
+				FC304AFB2EF04A9A00B3AA02 /* Profile */,
+				FC304AFF2EF04A9A00B3AA02 /* Workout */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		FITTRACKGROUP /* FitTrack */ = {
+			isa = PBXGroup;
+			children = (
+				FC304AE92EF04A9A00B3AA02 /* App */,
+				FC304AEA2EF04A9A00B3AA02 /* Info.plist */,
+				FC304AEE2EF04A9A00B3AA02 /* Models */,
+				FC304AF02EF04A9A00B3AA02 /* Resources */,
+				FC304AF22EF04A9A00B3AA02 /* Services */,
+				FC304AF32EF04A9A00B3AA02 /* ViewModels */,
+				FC304B002EF04A9A00B3AA02 /* Views */,
+			);
+			path = FitTrack;
+			sourceTree = "<group>";
+		};
+		PRODUCTSGROUP /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				FC304AE62EF04A9A00B3AA01 /* FitTrack.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		MAINGROUP = {
+			isa = PBXGroup;
+			children = (
+				FITTRACKGROUP /* FitTrack */,
+				PRODUCTSGROUP /* Products */,
+			);
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		FC304ABC2EF048B100B3AA02 /* FitTrack */ = {
+		FC304AE52EF04A9A00B3AA01 /* FitTrack */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = FC304ADE2EF048B300B3AA02 /* Build configuration list for PBXNativeTarget "FitTrack" */;
+			buildConfigurationList = TARGETCONFIGLIST /* Build configuration list for PBXNativeTarget "FitTrack" */;
 			buildPhases = (
-				FC304AB92EF048B100B3AA02 /* Sources */,
-				FC304ABA2EF048B100B3AA02 /* Frameworks */,
-				FC304ABB2EF048B100B3AA02 /* Resources */,
+				FC304AE22EF04A9A00B3AA01 /* Sources */,
+				FC304AE32EF04A9A00B3AA01 /* Frameworks */,
+				FC304AE42EF04A9A00B3AA01 /* Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				FC304ABF2EF048B100B3AA02 /* FitTrack */,
 			);
 			name = FitTrack;
-			packageProductDependencies = (
-			);
 			productName = FitTrack;
-			productReference = FC304ABD2EF048B100B3AA02 /* FitTrack.app */;
+			productReference = FC304AE62EF04A9A00B3AA01 /* FitTrack.app */;
 			productType = "com.apple.product-type.application";
-		};
-		FC304AC92EF048B300B3AA02 /* FitTrackTests */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = FC304AE12EF048B300B3AA02 /* Build configuration list for PBXNativeTarget "FitTrackTests" */;
-			buildPhases = (
-				FC304AC62EF048B300B3AA02 /* Sources */,
-				FC304AC72EF048B300B3AA02 /* Frameworks */,
-				FC304AC82EF048B300B3AA02 /* Resources */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-				FC304ACC2EF048B300B3AA02 /* PBXTargetDependency */,
-			);
-			fileSystemSynchronizedGroups = (
-				FC304ACD2EF048B300B3AA02 /* FitTrackTests */,
-			);
-			name = FitTrackTests;
-			packageProductDependencies = (
-			);
-			productName = FitTrackTests;
-			productReference = FC304ACA2EF048B300B3AA02 /* FitTrackTests.xctest */;
-			productType = "com.apple.product-type.bundle.unit-test";
-		};
-		FC304AD32EF048B300B3AA02 /* FitTrackUITests */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = FC304AE42EF048B300B3AA02 /* Build configuration list for PBXNativeTarget "FitTrackUITests" */;
-			buildPhases = (
-				FC304AD02EF048B300B3AA02 /* Sources */,
-				FC304AD12EF048B300B3AA02 /* Frameworks */,
-				FC304AD22EF048B300B3AA02 /* Resources */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-				FC304AD62EF048B300B3AA02 /* PBXTargetDependency */,
-			);
-			fileSystemSynchronizedGroups = (
-				FC304AD72EF048B300B3AA02 /* FitTrackUITests */,
-			);
-			name = FitTrackUITests;
-			packageProductDependencies = (
-			);
-			productName = FitTrackUITests;
-			productReference = FC304AD42EF048B300B3AA02 /* FitTrackUITests.xctest */;
-			productType = "com.apple.product-type.bundle.ui-testing";
 		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
-		FC304AB52EF048B100B3AA02 /* Project object */ = {
+		PROJECT /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
-				LastSwiftUpdateCheck = 2620;
-				LastUpgradeCheck = 2620;
-				TargetAttributes = {
-					FC304ABC2EF048B100B3AA02 = {
-						CreatedOnToolsVersion = 26.2;
-					};
-					FC304AC92EF048B300B3AA02 = {
-						CreatedOnToolsVersion = 26.2;
-						TestTargetID = FC304ABC2EF048B100B3AA02;
-					};
-					FC304AD32EF048B300B3AA02 = {
-						CreatedOnToolsVersion = 26.2;
-						TestTargetID = FC304ABC2EF048B100B3AA02;
-					};
-				};
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
 			};
-			buildConfigurationList = FC304AB82EF048B100B3AA02 /* Build configuration list for PBXProject "FitTrack" */;
+			buildConfigurationList = BUILDCONFIGLIST /* Build configuration list for PBXProject "FitTrack" */;
+			compatibilityVersion = "Xcode 14.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
 				en,
 				Base,
 			);
-			mainGroup = FC304AB42EF048B100B3AA02;
-			minimizedProjectReferenceProxies = 1;
-			preferredProjectObjectVersion = 77;
-			productRefGroup = FC304ABE2EF048B100B3AA02 /* Products */;
+			mainGroup = MAINGROUP;
+			productRefGroup = PRODUCTSGROUP /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				FC304ABC2EF048B100B3AA02 /* FitTrack */,
-				FC304AC92EF048B300B3AA02 /* FitTrackTests */,
-				FC304AD32EF048B300B3AA02 /* FitTrackUITests */,
+				FC304AE52EF04A9A00B3AA01 /* FitTrack */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		FC304ABB2EF048B100B3AA02 /* Resources */ = {
+		FC304AE42EF04A9A00B3AA01 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		FC304AC82EF048B300B3AA02 /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		FC304AD22EF048B300B3AA02 /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
+				FC304AEF2EF04A9A00B3AA15 /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		FC304AB92EF048B100B3AA02 /* Sources */ = {
+		FC304AE22EF04A9A00B3AA01 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		FC304AC62EF048B300B3AA02 /* Sources */ = {
-			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		FC304AD02EF048B300B3AA02 /* Sources */ = {
-			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
+				FC304AE72EF04A9A00B3AA10 /* ContentView.swift in Sources */,
+				FC304AE82EF04A9A00B3AA11 /* FitTrackApp.swift in Sources */,
+				FC304AEB2EF04A9A00B3AA12 /* DietPlan.swift in Sources */,
+				FC304AEC2EF04A9A00B3AA13 /* UserProfile.swift in Sources */,
+				FC304AED2EF04A9A00B3AA14 /* Workout.swift in Sources */,
+				FC304AF12EF04A9A00B3AA16 /* PoseDetectionService.swift in Sources */,
+				FC304AF42EF04A9A00B3AA17 /* CameraWorkoutView.swift in Sources */,
+				FC304AF62EF04A9A00B3AA18 /* DashboardView.swift in Sources */,
+				FC304AF82EF04A9A00B3AA19 /* DietPlanView.swift in Sources */,
+				FC304AFA2EF04A9A00B3AA20 /* ProfileView.swift in Sources */,
+				FC304AFC2EF04A9A00B3AA21 /* ActiveWorkoutView.swift in Sources */,
+				FC304AFD2EF04A9A00B3AA22 /* WorkoutBuilderView.swift in Sources */,
+				FC304AFE2EF04A9A00B3AA23 /* WorkoutListView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
-/* Begin PBXTargetDependency section */
-		FC304ACC2EF048B300B3AA02 /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			target = FC304ABC2EF048B100B3AA02 /* FitTrack */;
-			targetProxy = FC304ACB2EF048B300B3AA02 /* PBXContainerItemProxy */;
-		};
-		FC304AD62EF048B300B3AA02 /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			target = FC304ABC2EF048B100B3AA02 /* FitTrack */;
-			targetProxy = FC304AD52EF048B300B3AA02 /* PBXContainerItemProxy */;
-		};
-/* End PBXTargetDependency section */
-
 /* Begin XCBuildConfiguration section */
-		FC304ADC2EF048B300B3AA02 /* Debug */ = {
+		DEBUGCONFIG /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
-				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
 				CLANG_ANALYZER_NONNULL = YES;
-				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
 				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
 				CLANG_ENABLE_MODULES = YES;
 				CLANG_ENABLE_OBJC_ARC = YES;
-				CLANG_ENABLE_OBJC_WEAK = YES;
-				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
-				CLANG_WARN_BOOL_CONVERSION = YES;
-				CLANG_WARN_COMMA = YES;
-				CLANG_WARN_CONSTANT_CONVERSION = YES;
-				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
-				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
-				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
-				CLANG_WARN_EMPTY_BODY = YES;
-				CLANG_WARN_ENUM_CONVERSION = YES;
-				CLANG_WARN_INFINITE_RECURSION = YES;
-				CLANG_WARN_INT_CONVERSION = YES;
-				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
-				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
-				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
-				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
-				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
-				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
-				CLANG_WARN_STRICT_PROTOTYPES = YES;
-				CLANG_WARN_SUSPICIOUS_MOVE = YES;
-				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
-				CLANG_WARN_UNREACHABLE_CODE = YES;
-				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
 				COPY_PHASE_STRIP = NO;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
-				ENABLE_USER_SCRIPT_SANDBOXING = YES;
-				GCC_C_LANGUAGE_STANDARD = gnu17;
-				GCC_DYNAMIC_NO_PIC = NO;
 				GCC_NO_COMMON_BLOCKS = YES;
-				GCC_OPTIMIZATION_LEVEL = 0;
-				GCC_PREPROCESSOR_DEFINITIONS = (
-					"DEBUG=1",
-					"$(inherited)",
-				);
-				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
-				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
-				GCC_WARN_UNDECLARED_SELECTOR = YES;
-				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
-				GCC_WARN_UNUSED_FUNCTION = YES;
-				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
-				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = iphoneos;
-				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 			};
 			name = Debug;
 		};
-		FC304ADD2EF048B300B3AA02 /* Release */ = {
+		RELEASECONFIG /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
-				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
 				CLANG_ANALYZER_NONNULL = YES;
-				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
 				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
 				CLANG_ENABLE_MODULES = YES;
 				CLANG_ENABLE_OBJC_ARC = YES;
-				CLANG_ENABLE_OBJC_WEAK = YES;
-				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
-				CLANG_WARN_BOOL_CONVERSION = YES;
-				CLANG_WARN_COMMA = YES;
-				CLANG_WARN_CONSTANT_CONVERSION = YES;
-				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
-				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
-				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
-				CLANG_WARN_EMPTY_BODY = YES;
-				CLANG_WARN_ENUM_CONVERSION = YES;
-				CLANG_WARN_INFINITE_RECURSION = YES;
-				CLANG_WARN_INT_CONVERSION = YES;
-				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
-				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
-				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
-				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
-				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
-				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
-				CLANG_WARN_STRICT_PROTOTYPES = YES;
-				CLANG_WARN_SUSPICIOUS_MOVE = YES;
-				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
-				CLANG_WARN_UNREACHABLE_CODE = YES;
-				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
 				COPY_PHASE_STRIP = NO;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
-				ENABLE_USER_SCRIPT_SANDBOXING = YES;
-				GCC_C_LANGUAGE_STANDARD = gnu17;
 				GCC_NO_COMMON_BLOCKS = YES;
-				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
-				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
-				GCC_WARN_UNDECLARED_SELECTOR = YES;
-				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
-				GCC_WARN_UNUSED_FUNCTION = YES;
-				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
-				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
-				MTL_ENABLE_DEBUG_INFO = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				MTL_FAST_MATH = YES;
 				SDKROOT = iphoneos;
 				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
 				VALIDATE_PRODUCT = YES;
 			};
 			name = Release;
 		};
-		FC304ADF2EF048B300B3AA02 /* Debug */ = {
+		TARGETDEBUGCONFIG /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				ENABLE_PREVIEWS = YES;
+				DEVELOPMENT_TEAM = "";
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = FitTrack/Info.plist;
+				INFOPLIST_KEY_NSCameraUsageDescription = "FitTrack uses the camera to track your exercise form.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.arv.FlappyBird.FitTrack;
+				PRODUCT_BUNDLE_IDENTIFIER = com.fittrack.app;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Debug;
 		};
-		FC304AE02EF048B300B3AA02 /* Release */ = {
+		TARGETRELEASECONFIG /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				ENABLE_PREVIEWS = YES;
+				DEVELOPMENT_TEAM = "";
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = FitTrack/Info.plist;
+				INFOPLIST_KEY_NSCameraUsageDescription = "FitTrack uses the camera to track your exercise form.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.arv.FlappyBird.FitTrack;
+				PRODUCT_BUNDLE_IDENTIFIER = com.fittrack.app;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-			};
-			name = Release;
-		};
-		FC304AE22EF048B300B3AA02 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				BUNDLE_LOADER = "$(TEST_HOST)";
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.arv.FlappyBird.FitTrackTests;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				STRING_CATALOG_GENERATE_SYMBOLS = NO;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FitTrack.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/FitTrack";
-			};
-			name = Debug;
-		};
-		FC304AE32EF048B300B3AA02 /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				BUNDLE_LOADER = "$(TEST_HOST)";
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.arv.FlappyBird.FitTrackTests;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				STRING_CATALOG_GENERATE_SYMBOLS = NO;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FitTrack.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/FitTrack";
-			};
-			name = Release;
-		};
-		FC304AE52EF048B300B3AA02 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				GENERATE_INFOPLIST_FILE = YES;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.arv.FlappyBird.FitTrackUITests;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				STRING_CATALOG_GENERATE_SYMBOLS = NO;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_TARGET_NAME = FitTrack;
-			};
-			name = Debug;
-		};
-		FC304AE62EF048B300B3AA02 /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				GENERATE_INFOPLIST_FILE = YES;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.arv.FlappyBird.FitTrackUITests;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				STRING_CATALOG_GENERATE_SYMBOLS = NO;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_TARGET_NAME = FitTrack;
 			};
 			name = Release;
 		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		FC304AB82EF048B100B3AA02 /* Build configuration list for PBXProject "FitTrack" */ = {
+		BUILDCONFIGLIST /* Build configuration list for PBXProject "FitTrack" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				FC304ADC2EF048B300B3AA02 /* Debug */,
-				FC304ADD2EF048B300B3AA02 /* Release */,
+				DEBUGCONFIG /* Debug */,
+				RELEASECONFIG /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		FC304ADE2EF048B300B3AA02 /* Build configuration list for PBXNativeTarget "FitTrack" */ = {
+		TARGETCONFIGLIST /* Build configuration list for PBXNativeTarget "FitTrack" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				FC304ADF2EF048B300B3AA02 /* Debug */,
-				FC304AE02EF048B300B3AA02 /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
-		FC304AE12EF048B300B3AA02 /* Build configuration list for PBXNativeTarget "FitTrackTests" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				FC304AE22EF048B300B3AA02 /* Debug */,
-				FC304AE32EF048B300B3AA02 /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
-		FC304AE42EF048B300B3AA02 /* Build configuration list for PBXNativeTarget "FitTrackUITests" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				FC304AE52EF048B300B3AA02 /* Debug */,
-				FC304AE62EF048B300B3AA02 /* Release */,
+				TARGETDEBUGCONFIG /* Debug */,
+				TARGETRELEASECONFIG /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
 	};
-	rootObject = FC304AB52EF048B100B3AA02 /* Project object */;
+	rootObject = PROJECT /* Project object */;
 }
